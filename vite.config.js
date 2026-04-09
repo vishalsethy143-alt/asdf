@@ -6,6 +6,7 @@ export default defineConfig({
   plugins: [react()],
   server: {
     port: 3000,
-    host: true
+    host: true,
+    allowedHosts: ['ec2-13-201-121-105.ap-south-1.compute.amazonaws.com']
   }
 })

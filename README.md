@@ -51,7 +51,7 @@ To deploy this application on an AWS EC2 instance:
 
 8. Start the application using PM2:
    ```
-   pm2 start ecosystem.config.js
+   pm2 start ecosystem.config.cjs
    ```
 
 9. Save the PM2 configuration to restart on reboot:
